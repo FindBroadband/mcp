@@ -30,7 +30,7 @@ Streamable HTTP, no authentication. Both are listed in the official [MCP Registr
 /plugin install findbroadband-deals@findbroadband
 ```
 
-**ChatGPT:** install the [FindBroadband app](https://chatgpt.com/plugins/plugin_asdk_app_6a903582749c81918a70aeef2acfadbd). The outage checker is coming to ChatGPT soon.
+**ChatGPT:** install the [FindBroadband app](https://chatgpt.com/plugins/plugin_asdk_app_6a903582749c81918a70aeef2acfadbd) for deals. Install the [Internet Outage Checker app](https://chatgpt.com/plugins/plugin_asdk_app_6aea7c92bed88191b4c5e36daa8da7d3) for outages.
 
 **Cursor, VS Code and other clients:** add to your `mcp.json`:
 
