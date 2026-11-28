@@ -60,6 +60,12 @@ Try asking:
 
 The numbers come from FindBroadband, not the assistant. When you pick a deal, you switch on findbroadbanddeals.com. Nothing is bought inside the chat.
 
+![Deals for your address](assets/screenshots/deals-01-deals-for-your-address.png)
+
+![Just ask for what you want](assets/screenshots/deals-02-just-ask.png)
+
+![Paying too much?](assets/screenshots/deals-03-paying-too-much.png)
+
 ## Outage checker: tools
 
 | Tool | What it does |
