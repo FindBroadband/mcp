@@ -54,7 +54,7 @@ Streamable HTTP, no authentication. Both are listed in the official [MCP Registr
 
 Try asking:
 
-- "Find broadband deals at 1 Fyfields, SS13 1HJ."
+- "What broadband can I get at E14 3TJ?"
 - "I'm with Sky paying £44 a month for 100Mb at SS13 1HJ. Am I overpaying?"
 - "Find me full fibre under £30 a month with no mid-contract price rises."
 
